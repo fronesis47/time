@@ -5,6 +5,15 @@ date: updated 2 November 2026
 ---
 
 
+<!-- Thoughts for next time:
+Plato x2 (primary, secondary - as below)
+Machiavelli x2 (primary, secondary)
+Kant x2 (as below)
+Nietzsche x2 (HtH, Twilight)
+Foucault x2 (NGH, others TBD) -->
+
+
+
 # Seminar Schedule
 
 | Date | Author(s) and Reading(s) | Selections |
@@ -23,7 +32,6 @@ date: updated 2 November 2026
 |  30 Nov  |  Coole, *Negativity and Politics*[^2]  | 1–84 |
 | 7 Dec |     Coole, *Negativity and Politics*  | 85–121; 230–245   |
 | 17 Dec | **Final Exam**     |   *2–5pm*   |
-
 
 
 [^1]: Preface to the end of the Second Part (the Transcendental Logic) of the Transcendental doctrine of the elements, all in the "B" edition. This comprises a total of approximately 63 pages in the Cambridge Edition. Make sure to skip the "A" versions of the preface and the intro.
